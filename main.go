@@ -13,4 +13,5 @@ func main() {
 		return
 	}
 	fmt.Println("Não sou alfanumérico")
+	fmt.Println("versão 1.0.0")
 }
